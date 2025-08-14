@@ -30,19 +30,6 @@ namespace Presentation
             builder.Services.AddScoped<IProductRepository, ProductRepository>();
             #endregion
             
-            // Configure AutoMapper with proper error handling
-            try
-            {
-                builder.Services.AddAutoMapper(typeof(MappingProfile));
-            }
-            catch (Exception ex)
-            {
-                // Log the error during startup
-                var logger = builder.Services.BuildServiceProvider().GetService<ILogger<Program>>();
-                logger?.LogError(ex, "Failed to configure AutoMapper: {Message}", ex.Message);
-                throw; // Re-throw to prevent application from starting with invalid configuration
-            }
-            
             builder.Services.AddControllers();
             // Learn more about configuring Swagger/OpenAPI at https://aka.ms/aspnetcore/swashbuckle
             builder.Services.AddEndpointsApiExplorer();

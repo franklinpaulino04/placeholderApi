@@ -17,3 +17,4 @@ C:\Users\fpaulino\source\repos\placeholderApi\Infrastructure\obj\Debug\net8.0\In
 C:\Users\fpaulino\source\repos\placeholderApi\Infrastructure\obj\Debug\net8.0\ref\Infrastructure.dll
 C:\Users\fpaulino\source\repos\placeholderApi\Infrastructure\bin\Debug\net8.0\Infrastructure.runtimeconfig.json
 C:\Users\fpaulino\source\repos\placeholderApi\Infrastructure\obj\Debug\net8.0\Infrastructure.genruntimeconfig.cache
+C:\Users\fpaulino\source\repos\placeholderApi\Infrastructure\obj\Debug\net8.0\Infrastructure.sourcelink.json

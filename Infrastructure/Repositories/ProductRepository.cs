@@ -14,7 +14,7 @@ public class ProductRepository : IProductRepository
         _context = context;
     }
     
-    public async Task<List<Product>> GetAllAsync() => await _context.Products.ToListAsync();
+    public async Task<IEnumerable<Product>> GetAllAsync() => await _context.Products.ToListAsync();
 
     public async Task<Product> GetAsync(int id)
     {

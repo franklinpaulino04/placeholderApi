@@ -275,3 +275,4 @@ C:\Users\fpaulino\source\repos\placeholderApi\Presentation\bin\Debug\net8.0\runt
 C:\Users\fpaulino\source\repos\placeholderApi\Presentation\bin\Debug\net8.0\runtimes\browser\lib\net8.0\System.Text.Encodings.Web.dll
 C:\Users\fpaulino\source\repos\placeholderApi\Presentation\bin\Debug\net8.0\Infrastructure.dll
 C:\Users\fpaulino\source\repos\placeholderApi\Presentation\bin\Debug\net8.0\Infrastructure.pdb
+C:\Users\fpaulino\source\repos\placeholderApi\Presentation\obj\Debug\net8.0\Presentation.sourcelink.json
